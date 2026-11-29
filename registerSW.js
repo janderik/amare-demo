@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/amare-demo/sw.js', { scope: '/amare-demo/' })})}
